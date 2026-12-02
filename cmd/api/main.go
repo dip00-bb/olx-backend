@@ -19,7 +19,7 @@ func main() {
 		w.WriteHeader(http.StatusOK)
 		w.Write([]byte(
 			`{
-				"status":"ok"
+				"status":"okay"
 			}`,
 		))
 	})
